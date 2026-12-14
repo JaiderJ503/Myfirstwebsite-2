@@ -1,0 +1,32 @@
+*{
+    box-sizing:border-box;
+    border: 2px solid rgb(252,252,252);
+}
+
+body {
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Segoe UI' , tahoma, Verdana, Geneva, Verdana, sans-serif;
+    background-color: antiquewhite;  
+}
+
+nav{
+    background-color: #FADD00 ;
+}
+
+
+
+section{
+    background-color: #B400FA;
+}
+
+
+
+.altura-mav {
+    height: 200px;
+}
+
+.altura{
+    height: 200px;
+}
+
